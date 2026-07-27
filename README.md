@@ -25,7 +25,7 @@ SocraticMind AI operates as an interactive **Socratic Study Buddy**:
 
 ## 🚀 Live Demo & Repository Guide
 
-* **Live Application URL**: `https://socraticmind-ai.vercel.app` *(Placeholder)*
+* **Live Application URL** https://app.netlify.com/projects/ai-socraticmind/overview *(Placeholder)*
 * **GitHub Repository**: `https://github.com/academic-ai/socraticmind-ai` *(Placeholder)*
 
 ---
