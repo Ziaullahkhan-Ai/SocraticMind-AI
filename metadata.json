@@ -1,0 +1,6 @@
+{
+  "name": "SocraticMind AI",
+  "description": "Interactive Socratic AI study buddy creating active-recall quizzes, key concept flashcards with spaced repetition, and Socratic clarification from academic notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
